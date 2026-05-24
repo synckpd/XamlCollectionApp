@@ -1,0 +1,11 @@
+D:\source\XamlCollectionApp\MyLibrary\bin\Debug\net10.0\MyLibrary.deps.json
+D:\source\XamlCollectionApp\MyLibrary\bin\Debug\net10.0\MyLibrary.dll
+D:\source\XamlCollectionApp\MyLibrary\bin\Debug\net10.0\MyLibrary.pdb
+D:\source\XamlCollectionApp\MyLibrary\obj\Debug\net10.0\MyLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\XamlCollectionApp\MyLibrary\obj\Debug\net10.0\MyLibrary.AssemblyInfoInputs.cache
+D:\source\XamlCollectionApp\MyLibrary\obj\Debug\net10.0\MyLibrary.AssemblyInfo.cs
+D:\source\XamlCollectionApp\MyLibrary\obj\Debug\net10.0\MyLibrary.csproj.CoreCompileInputs.cache
+D:\source\XamlCollectionApp\MyLibrary\obj\Debug\net10.0\MyLibrary.dll
+D:\source\XamlCollectionApp\MyLibrary\obj\Debug\net10.0\refint\MyLibrary.dll
+D:\source\XamlCollectionApp\MyLibrary\obj\Debug\net10.0\MyLibrary.pdb
+D:\source\XamlCollectionApp\MyLibrary\obj\Debug\net10.0\ref\MyLibrary.dll

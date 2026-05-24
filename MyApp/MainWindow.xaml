@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Window
+  x:Class="MyApp.MainWindow"
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:c="using:MyApp"
+  xmlns:n="using:MyLibrary.Navigation"
+  xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+  xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+  mc:Ignorable="d"
+  Title="MyApp">
+
+  <Window.SystemBackdrop>
+    <MicaBackdrop />
+  </Window.SystemBackdrop>
+
+  <Grid Padding="30">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="*" />
+    </Grid.RowDefinitions>
+    <StackPanel
+      Orientation="Horizontal"
+      Spacing="30">
+      <Button
+        x:Name="MyButton"
+        Content="Request"
+        Click="MyButton_Click" />
+      <TextBlock x:Name="MyText" />
+    </StackPanel>
+    <Grid Grid.Row="1">
+      <c:MyControl x:Name="MyCon">
+        <c:MyControl.NavigationRequest>
+          <n:NavigationRequest Route="LoginPage">
+            <n:NavigationRequest.Parameters>
+              <n:NavigationParameters>
+                <n:NavigationParameters.Items>
+                  <n:Parameter
+                    Key="UserId"
+                    Value="John Doe" />
+                </n:NavigationParameters.Items>
+              </n:NavigationParameters>
+            </n:NavigationRequest.Parameters>
+          </n:NavigationRequest>
+        </c:MyControl.NavigationRequest>
+      </c:MyControl>
+    </Grid>
+  </Grid>
+</Window>

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/_Solution/">
+    <File Path=".editorconfig" />
+    <File Path="Settings.XamlStyler" />
+  </Folder>
+  <Project Path="MyApp/MyApp.csproj" Id="3361561e-ac90-4507-8196-93f8025b5e94">
+    <Platform Project="x64" />
+    <Deploy />
+  </Project>
+  <Project Path="MyLibrary/MyLibrary.csproj" Id="242ea28a-4935-431b-a812-4b4e3b5ef770" />
+</Solution>
